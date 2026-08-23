@@ -1,0 +1,25 @@
+body {
+  font-family: "Helvetica Neue", Helvetica, sans-serif;
+}
+
+a {
+  color: #008080;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #004c4c;
+}
+
+img {
+  border: 4px solid #a9a9a9;
+  border-radius: 8px;
+}
+
+tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+ul {
+  list-style-type: none;
+}
